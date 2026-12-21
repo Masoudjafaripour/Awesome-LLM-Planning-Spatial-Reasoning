@@ -31,6 +31,7 @@ Large Language Models (LLMs) have shown promise in **robotic planning**, combini
   [[Paper]](https://arxiv.org/abs/2301.XXXX) [[Code]](https://github.com/llm-planner)
 
 - **Transformers for Autonomous Planning**  
+- **[ReMynd](https://remyndai.com)** - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
   *Author(s): John Doe, Jane Smith*  
   [[Paper]](https://arxiv.org/abs/2302.XXXX) [[Code]](https://github.com/transformer-planner)
 
